@@ -1,8 +1,8 @@
 Welcome to the Ionic-Project wiki!
 
 
-Commands:
+**Commands:**
 
-Install the Ionic and Cordova CLI:
+**Install the Ionic and Cordova CLI:**
 `npm install -g ionic cordova` 
 
