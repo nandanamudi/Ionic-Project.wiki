@@ -28,6 +28,10 @@ Our code inside of src/ is transpiled into the correct Javascript version that t
 _src/app/app.module.ts is the entry point for our app._
 
 
+_The main template for the app is in src/app/app.html_
+***
+dnfvndlv
+
 
 
 
