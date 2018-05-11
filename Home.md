@@ -24,6 +24,7 @@ _src/index.html is the main entry point for the app, though its purpose is to se
 
 
 Our code inside of src/ is transpiled into the correct Javascript version that the browser understands (currently, ES5). That means we can work at a higher level using TypeScript, but compile down to the older form of Javascript the browser needs.
+
 _src/app/app.module.ts is the entry point for our app._
 
 
