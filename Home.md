@@ -4,6 +4,7 @@
 **_Commands:_**
 
 _Install the Ionic and Cordova CLI:_ `npm install -g ionic cordova` 
+- Try with sudo if it doesn't work
 
 _create your first Ionic app:_ `ionic start helloWorld blank`
 
